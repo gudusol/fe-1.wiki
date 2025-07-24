@@ -43,8 +43,8 @@
 | ------------------------------------------------------------------------------ | ------ | --------- |
 | [2025-07-21](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-21%EC%9D%BC-TIL) |        |           |
 | [2025-07-22](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-22%EC%9D%BC-TIL) |        |           |
-| [2025-07-23]()                                                                 |        |           |
-| [2025-07-24]()                                                                 |        |           |
+| [2025-07-23](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-23%EC%9D%BC-TIL) |        |           |
+| [2025-07-24](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-24%EC%9D%BC-TIL) |        |           |
 | [2025-07-25]()                                                                 |        |           |
 
 </details>
