@@ -9,13 +9,13 @@
 <details>
 <summary>📍 1주차 (2025.07.07 ~ 2025.07.11)</summary>
 
-| 날짜                                                                           | 키워드 | 주요 내용 |
-| ------------------------------------------------------------------------------ | ------ | --------- |
-| [2025-07-07](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-07%EC%9D%BC-TIL) |        |           |
-| [2025-07-08](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-08%EC%9D%BC-TIL) |        |           |
-| [2025-07-09](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-09%EC%9D%BC-TIL) |        |           |
-| [2025-07-10](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-10%EC%9D%BC-TIL) |        |           |
-| [2025-07-11](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-11%EC%9D%BC-TIL) |        |           |
+| 날짜                                                                           | 활동                | 키워드                            |
+| ------------------------------------------------------------------------------ | ------------------- | --------------------------------- |
+| [2025-07-07](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-07%EC%9D%BC-TIL) | OT, 수업            | NPM, 페어 프로그래밍, http-server |
+| [2025-07-08](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-08%EC%9D%BC-TIL) | 종프                | 아이데이션, 브레인스토밍          |
+| [2025-07-09](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-09%EC%9D%BC-TIL) | 수업, 가계부        | 라우팅, 컴포넌트                  |
+| [2025-07-10](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-10%EC%9D%BC-TIL) | 가계부              | css, font                         |
+| [2025-07-11](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-11%EC%9D%BC-TIL) | 가계부, 주간 피드백 | 프로젝트 구조, javascript, 피드백 |
 
 </details>
 
@@ -24,13 +24,13 @@
 <details>
 <summary>📍 2주차 (2025.07.14 ~ 2025.07.18)</summary>
 
-| 날짜                                                                           | 키워드 | 주요 내용 |
-| ------------------------------------------------------------------------------ | ------ | --------- |
-| [2025-07-14](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-14%EC%9D%BC-TIL) |        |           |
-| [2025-07-15](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-15%EC%9D%BC-TIL) |        |           |
-| [2025-07-16](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-16%EC%9D%BC-TIL) |        |           |
-| [2025-07-17](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-17%EC%9D%BC-TIL) |        |           |
-| [2025-07-18](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-18%EC%9D%BC-TIL) |        |           |
+| 날짜                                                                           | 활동                | 키워드                                  |
+| ------------------------------------------------------------------------------ | ------------------- | --------------------------------------- |
+| [2025-07-14](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-14%EC%9D%BC-TIL) | 수업, 가계부        | Class, 이벤트, 비동기, 클로저           |
+| [2025-07-15](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-15%EC%9D%BC-TIL) | 가게부, 종프        | Observer 패턴,                          |
+| [2025-07-16](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-16%EC%9D%BC-TIL) | 수업, 가계부        | 비동기, class, prototype                |
+| [2025-07-17](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-17%EC%9D%BC-TIL) | 가계부              | 트러블슈팅(라우팅, 이벤트 위임, 의존성) |
+| [2025-07-18](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-18%EC%9D%BC-TIL) | 가계부, 주간 피드백 | javascript, 프로젝트 설계, 피드백       |
 
 </details>
 
@@ -39,13 +39,13 @@
 <details open>
 <summary>📍 3주차 (2025.07.21 ~ 2025.07.25)</summary>
 
-| 날짜                                                                           | 키워드 | 주요 내용 |
-| ------------------------------------------------------------------------------ | ------ | --------- |
-| [2025-07-21](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-21%EC%9D%BC-TIL) |        |           |
-| [2025-07-22](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-22%EC%9D%BC-TIL) |        |           |
-| [2025-07-23](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-23%EC%9D%BC-TIL) |        |           |
-| [2025-07-24](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-24%EC%9D%BC-TIL) |        |           |
-| [2025-07-25]()                                                                 |        |           |
+| 날짜                                                                           | 활동                 | 키워드                                             |
+| ------------------------------------------------------------------------------ | -------------------- | -------------------------------------------------- |
+| [2025-07-21](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-21%EC%9D%BC-TIL) | 수업, Taskify        | SPA, React, state, Vite                            |
+| [2025-07-22](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-22%EC%9D%BC-TIL) | Taskify, 종프        | text 정렬, svgr, path alias,                       |
+| [2025-07-23](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-23%EC%9D%BC-TIL) | 수업, Taskify        | React, 패키지, Context API, 모달                   |
+| [2025-07-24](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-24%EC%9D%BC-TIL) | Taskify              | 리액트 렌더링, useEffect, Promise.all, Soft Delete |
+| [2025-07-25]()                                                                 | Taskify, 주간 피드백 |                                                    |
 
 </details>
 
