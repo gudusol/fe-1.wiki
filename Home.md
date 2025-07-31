@@ -36,15 +36,30 @@
 
 ---
 
-<details open>
+<details>
 <summary>📍 3주차 (2025.07.21 ~ 2025.07.25)</summary>
 
-| 날짜                                                                           | 활동                 | 키워드                                             |
-| ------------------------------------------------------------------------------ | -------------------- | -------------------------------------------------- |
-| [2025-07-21](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-21%EC%9D%BC-TIL) | 수업, Taskify        | SPA, React, state, Vite                            |
-| [2025-07-22](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-22%EC%9D%BC-TIL) | Taskify, 종프        | text 정렬, svgr, path alias,                       |
-| [2025-07-23](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-23%EC%9D%BC-TIL) | 수업, Taskify        | React, 패키지, Context API, 모달                   |
-| [2025-07-24](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-24%EC%9D%BC-TIL) | Taskify              | 리액트 렌더링, useEffect, Promise.all, Soft Delete |
-| [2025-07-25]()                                                                 | Taskify, 주간 피드백 |                                                    |
+| 날짜                                                                           | 활동                 | 키워드                                                          |
+| ------------------------------------------------------------------------------ | -------------------- | --------------------------------------------------------------- |
+| [2025-07-21](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-21%EC%9D%BC-TIL) | 수업, Taskify        | SPA, React, state, Vite                                         |
+| [2025-07-22](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-22%EC%9D%BC-TIL) | Taskify, 종프        | text 정렬, svgr, path alias,                                    |
+| [2025-07-23](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-23%EC%9D%BC-TIL) | 수업, Taskify        | React, 패키지, Context API, 모달                                |
+| [2025-07-24](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-24%EC%9D%BC-TIL) | Taskify              | 리액트 렌더링, useEffect, Promise.all, Soft Delete              |
+| [2025-07-25](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-25%EC%9D%BC-TIL) | Taskify, 주간 피드백 | 폴더구조, Husky, Atomic Design System, Storybook, 에러 바운더리 |
+
+</details>
+
+---
+
+<details open>
+<summary>📍 4주차 (2025.07.28 ~ 2025.08.01)</summary>
+
+| 날짜                                                                           | 활동                | 키워드                                             |
+| ------------------------------------------------------------------------------ | ------------------- | -------------------------------------------------- |
+| [2025-07-28](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-28%EC%9D%BC-TIL) | 토닥, 프로젝트 세팅 | pnpm, github workflow, prettier, Tanstack Devtools |
+| [2025-07-29](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-29%EC%9D%BC-TIL) | 토닥, 수업          | tailwind, ESM, 폴더 구조, TypeScript               |
+| [2025-07-30](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-30%EC%9D%BC-TIL) | 토닥                | React Hook Form, Zod                               |
+| [2025-07-31](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-31%EC%9D%BC-TIL) | 토닥                |                                                    |
+| [2025-08-01]()                                                                 |                     |                                                    |
 
 </details>
