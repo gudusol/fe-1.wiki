@@ -59,7 +59,7 @@
 | [2025-07-28](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-28%EC%9D%BC-TIL) | 토닥, 프로젝트 세팅 | pnpm, github workflow, prettier, Tanstack Devtools |
 | [2025-07-29](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-29%EC%9D%BC-TIL) | 토닥, 수업          | tailwind, ESM, 폴더 구조, TypeScript               |
 | [2025-07-30](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-30%EC%9D%BC-TIL) | 토닥                | React Hook Form, Zod                               |
-| [2025-07-31](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-31%EC%9D%BC-TIL) | 토닥                |                                                    |
-| [2025-08-01]()                                                                 |                     |                                                    |
+| [2025-07-31](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-31%EC%9D%BC-TIL) | 토닥, 트러블슈팅    | tailwind, shadcn, 컴포넌트 설계, 애니메이션        |
+| [2025-08-01](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-01%EC%9D%BC-TIL) | 토닥, 주간 피드백   | 태스크 관리, 라이브러리, RSC, 테스트, 빌드         |
 
 </details>
