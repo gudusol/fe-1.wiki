@@ -51,7 +51,7 @@
 
 ---
 
-<details open>
+<details>
 <summary>📍 4주차 (2025.07.28 ~ 2025.08.01)</summary>
 
 | 날짜                                                                           | 활동                | 키워드                                             |
@@ -61,5 +61,20 @@
 | [2025-07-30](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-30%EC%9D%BC-TIL) | 토닥                | React Hook Form, Zod                               |
 | [2025-07-31](https://github.com/gudusol/fe-1/wiki/07%EC%9B%94-31%EC%9D%BC-TIL) | 토닥, 트러블슈팅    | tailwind, shadcn, 컴포넌트 설계, 애니메이션        |
 | [2025-08-01](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-01%EC%9D%BC-TIL) | 토닥, 주간 피드백   | 태스크 관리, 라이브러리, RSC, 테스트, 빌드         |
+
+</details>
+
+---
+
+<details open>
+<summary>📍 5주차 (2025.08.04 ~ 2025.08.08)</summary>
+
+| 날짜                                                                           | 활동       | 키워드                      |
+| ------------------------------------------------------------------------------ | ---------- | --------------------------- |
+| [2025-08-04](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-04%EC%9D%BC-TIL) | 토닥, 수업 | 에러처리, Redux, reducer    |
+| [2025-08-05](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-05%EC%9D%BC-TIL) | 토닥       |                             |
+| [2025-08-06](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-06%EC%9D%BC-TIL) | 토닥       | REST, 인증/인가, 토큰, CORS |
+| [2025-08-07](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-07%EC%9D%BC-TIL) | 토닥       |                             |
+| [2025-08-08](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-08%EC%9D%BC-TIL) | 토닥       |                             |
 
 </details>
