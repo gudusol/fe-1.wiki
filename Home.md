@@ -69,12 +69,12 @@
 <details open>
 <summary>📍 5주차 (2025.08.04 ~ 2025.08.08)</summary>
 
-| 날짜                                                                           | 활동       | 키워드                      |
-| ------------------------------------------------------------------------------ | ---------- | --------------------------- |
-| [2025-08-04](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-04%EC%9D%BC-TIL) | 토닥, 수업 | 에러처리, Redux, reducer    |
-| [2025-08-05](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-05%EC%9D%BC-TIL) | 토닥       |                             |
-| [2025-08-06](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-06%EC%9D%BC-TIL) | 토닥       | REST, 인증/인가, 토큰, CORS |
-| [2025-08-07](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-07%EC%9D%BC-TIL) | 토닥       |                             |
-| [2025-08-08](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-08%EC%9D%BC-TIL) | 토닥       |                             |
+| 날짜                                                                           | 활동        | 키워드                               |
+| ------------------------------------------------------------------------------ | ----------- | ------------------------------------ |
+| [2025-08-04](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-04%EC%9D%BC-TIL) | 토닥, 수업  | 에러처리, Redux, reducer             |
+| [2025-08-05](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-05%EC%9D%BC-TIL) | 토닥        | API, Mock Data                       |
+| [2025-08-06](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-06%EC%9D%BC-TIL) | 토닥        | REST, 인증/인가, 토큰, CORS          |
+| [2025-08-07](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-07%EC%9D%BC-TIL) | 토닥        | openapi-fetch, useQuery, useMutation |
+| [2025-08-08](https://github.com/gudusol/fe-1/wiki/08%EC%9B%94-08%EC%9D%BC-TIL) | 토닥 , 시연 | 시연 피드백, dotenv, 도메인 설계     |
 
 </details>
